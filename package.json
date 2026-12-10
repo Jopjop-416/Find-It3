@@ -72,6 +72,7 @@
     "@vitejs/plugin-react": "4.7.0",
     "@vitest/coverage-v8": "^4.1.5",
     "concurrently": "^10.0.5",
+    "cypress": "^16.5.0",
     "tailwindcss": "4.1.12",
     "vite": "^6.4.2",
     "vitest": "^4.1.5"
